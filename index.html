@@ -6,14 +6,14 @@
     <title>The Silo Forge — Local-first desktop engineering</title>
 
     <meta name="description"
-          content="Independent engineering workshop taking direct contracts for desktop systems, hardware integration, and offline-first applications. Proof of work: ScriptCast, an in-house audio drama production pipeline.">
+          content="Independent engineering workshop taking direct contracts for desktop systems, hardware integration, and offline-first applications. Featured work: ScriptCast, an in-house audio drama production pipeline.">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="The Silo Forge">
     <meta property="og:title" content="The Silo Forge — Local-first desktop engineering">
     <meta property="og:description"
-          content="Direct contracts for desktop systems, hardware integration, and offline-first applications. Proof of work: ScriptCast.">
+          content="Direct contracts for desktop systems, hardware integration, and offline-first applications. Featured work: ScriptCast.">
     <meta property="og:url" content="https://thesiloforge.com/">
     <meta property="og:image" content="https://thesiloforge.com/og-hub.png">
     <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="The Silo Forge — Local-first desktop engineering">
     <meta name="twitter:description"
-          content="Direct contracts for desktop systems, hardware integration, and offline-first applications. Proof of work: ScriptCast.">
+          content="Direct contracts for desktop systems, hardware integration, and offline-first applications. Featured work: ScriptCast.">
     <meta name="twitter:image" content="https://thesiloforge.com/og-hub.png">
 
     <!-- Structured data -->
@@ -38,7 +38,8 @@
             "email": "contact@thesiloforge.com",
             "description": "Independent engineering workshop taking direct contracts for desktop systems, hardware integration, and offline-first applications.",
             "sameAs": [
-                "https://www.linkedin.com/in/TU-PERFIL-LINKEDIN"
+                "https://www.linkedin.com/in/byronsdec",
+                "https://www.youtube.com/@TheSpectralCabinet"
             ]
         }
     </script>
@@ -187,11 +188,6 @@
             margin-bottom: 22px;
         }
 
-        h1 .dim {
-            color: var(--text-secondary);
-            font-weight: 400;
-        }
-
         .subhead {
             font-size: 16px;
             line-height: 1.7;
@@ -311,10 +307,6 @@
             border-radius: 3px;
         }
 
-        .case-study {
-            margin-bottom: 88px;
-        }
-
         .case-card {
             background: var(--surface);
             border: 1px solid var(--border);
@@ -358,9 +350,15 @@
             margin-top: 12px;
         }
 
+        .case-card .case-links {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 18px;
+            margin-top: 18px;
+        }
+
         .case-card .case-link {
             display: inline-block;
-            margin-top: 16px;
             font-family: var(--mono);
             font-size: 12px;
             color: var(--accent-scriptcast);
@@ -407,7 +405,7 @@
         }
 
         .about p {
-            font-size: 14.5px;
+            font-size: 15px;
             line-height: 1.75;
             color: var(--text-secondary);
             max-width: 620px;
@@ -479,7 +477,7 @@
 
         footer p, footer a {
             font-family: var(--mono);
-            font-size: 11.5px;
+            font-size: 12px;
             color: var(--text-muted);
         }
 
@@ -531,7 +529,7 @@
         </a>
         <nav>
             <a href="/services/">Services</a>
-            <a href="#proof">Proof of Work</a>
+            <a href="#built">What's Built</a>
             <a href="#about">About</a>
             <a href="mailto:contact@thesiloforge.com">Contact</a>
         </nav>
@@ -564,7 +562,7 @@
                 <p class="product-desc">
                     Desktop software and hardware integration under direct contract: CNC and industrial machine
                     control, unattended kiosks, enterprise data synchronization, and offline-first clients.
-                    18 years of experience, direct senior execution, asynchronous communication.
+                    Over 20 years of experience, direct senior execution, asynchronous communication.
                 </p>
                 <div class="product-meta">
                     <code>.NET / C#</code> <code>JavaFX</code> <code>Serial Protocols</code>
@@ -575,9 +573,9 @@
         </div>
     </section>
 
-    <!-- PROOF OF WORK (ScriptCast as case study) -->
-    <section id="proof">
-        <div class="section-label">Proof of Work</div>
+    <!-- WHAT'S BUILT (ScriptCast as case study) -->
+    <section id="built">
+        <div class="section-label">What's Built</div>
         <div class="products">
 
             <a href="/scriptcast/" class="product-card active">
@@ -586,32 +584,36 @@
                     <span class="product-tag scriptcast">In-house Project</span>
                 </div>
                 <p class="product-desc">
-                    An in-house audio drama production workstation. Parses structured YAML scripts, drives local
-                    voice and sound synthesis through a dedicated Python inference microservice, mixes multi-stem
-                    timelines with FFmpeg filter graphs and timeline-based ducking, and masters to EBU R128 or
-                    Audible / ACX targets before packaging FLAC, MP3 and M4B.
+                    An in-house audio drama production workstation. Compiles multi-language YAML scripts, drives local
+                    voice and sound synthesis through a Python FastAPI inference microservice, mixes multi-stem
+                    timelines with FFmpeg filter graphs and frame-evaluated ducking, and runs two-pass mastering
+                    before packaging FLAC, MP3, M4B, and 1080p MP4 deliverables.
                 </p>
                 <div class="product-meta">
-                    <code>C# / Avalonia</code> <code>Python Inference Service</code> <code>FFmpeg / EBU R128</code>
+                    <code>C# / Avalonia</code> <code>Python FastAPI</code> <code>FFmpeg / EBU R128</code>
                     <code>ATL Tagging</code>
                 </div>
             </a>
 
             <div class="case-card">
-                <div class="case-label">Produced with ScriptCast</div>
-                <h3>The Empty House</h3>
-                <div class="meta">Algernon Blackwood · 1906 · Target runtime: approx. 45 minutes</div>
+                <div class="case-label">In Production · The Spectral Cabinet</div>
+                <h3>The Empty House &amp; Ongoing Series</h3>
+                <div class="meta">Full-Cast Supernatural Audio Dramas · Public Domain Classics</div>
                 <p>
-                    Pilot episode of a planned series of full-cast adaptations of public-domain ghost stories.
-                    Characters, dialogue, ambience, music, spatial placement, and mastering targets are defined in a
-                    single YAML script and rendered locally.
+                    An audio-first imprint producing full-cast dramatizations of classic supernatural short stories.
+                    Characters, localized dialogue, looped ambience, music cues, spatial placement, and mastering
+                    targets are defined in YAML and compiled locally end-to-end.
                 </p>
                 <p>
-                    The pilot is the end-to-end test of the pipeline: script parsing, multi-voice generation, stem
-                    normalization, timeline mixing and ducking, broadcast loudness mastering, and chaptered M4B
-                    packaging. Testing is in progress.
+                    Launched with <em>The Empty House</em> (Algernon Blackwood, 1906)—a 45-minute adaptation across
+                    176 dialogue lines—the catalog is live and growing as an ongoing production run of the pipeline.
                 </p>
-                <a href="/scriptcast/#pipeline" class="case-link">See the pipeline →</a>
+                <div class="case-links">
+                    <a href="https://www.youtube.com/@TheSpectralCabinet" target="_blank" rel="noopener noreferrer" class="case-link">
+                        Listen on @TheSpectralCabinet →
+                    </a>
+                    <a href="/scriptcast/#pipeline" class="case-link">See the pipeline →</a>
+                </div>
             </div>
 
         </div>
@@ -630,7 +632,7 @@
     <section id="about" class="about">
         <div class="section-label">About</div>
         <p>
-            The Silo Forge is a one-person workshop with 18 years of desktop and hardware-integration engineering
+            The Silo Forge is a one-person workshop with over 20 years of desktop and hardware-integration engineering
             behind it. Available for direct B2B contracts: asynchronous communication, direct senior execution,
             no intermediary management.
         </p>
@@ -642,6 +644,8 @@
         <div class="connect">
             <span class="label">Connect</span>
             <a href="https://www.linkedin.com/in/byronsdec" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <span class="sep">·</span>
+            <a href="https://www.youtube.com/@TheSpectralCabinet" target="_blank" rel="noopener noreferrer">YouTube</a>
             <span class="sep">·</span>
             <a href="mailto:contact@thesiloforge.com">contact@thesiloforge.com</a>
         </div>

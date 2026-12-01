@@ -47,7 +47,8 @@
                 "url": "https://thesiloforge.com/"
             },
             "sameAs": [
-                "https://www.linkedin.com/in/TU-PERFIL-LINKEDIN"
+                "https://www.linkedin.com/in/byronsdec",
+                "https://www.youtube.com/@TheSpectralCabinet"
             ]
         }
     </script>
@@ -244,7 +245,7 @@
 
         .subhead code {
             font-family: var(--mono);
-            font-size: 14.5px;
+            font-size: 15px;
             color: var(--text-primary);
             background: var(--surface-raised);
             border: 1px solid var(--border);
@@ -296,10 +297,6 @@
 
         .code-body .key {
             color: var(--text-primary);
-        }
-
-        .code-body .val {
-            color: var(--text-secondary);
         }
 
         .code-body .str {
@@ -397,7 +394,7 @@
         }
 
         .pipeline-text p {
-            font-size: 13.5px;
+            font-size: 14px;
             line-height: 1.6;
             color: var(--text-secondary);
         }
@@ -432,14 +429,14 @@
         }
 
         .feature-text h3 {
-            font-size: 14.5px;
+            font-size: 15px;
             font-weight: 500;
             color: var(--text-primary);
             margin-bottom: 4px;
         }
 
         .feature-text p {
-            font-size: 13.5px;
+            font-size: 14px;
             line-height: 1.6;
             color: var(--text-secondary);
         }
@@ -485,6 +482,20 @@
 
         .case-study p + p {
             margin-top: 12px;
+        }
+
+        .case-study .case-link {
+            display: inline-block;
+            margin-top: 18px;
+            font-family: var(--mono);
+            font-size: 13px;
+            font-weight: 500;
+            color: var(--accent);
+        }
+
+        .case-study .case-link:hover {
+            text-decoration: underline;
+            text-underline-offset: 3px;
         }
 
         .specs-grid {
@@ -547,12 +558,6 @@
             border: 1px solid var(--accent-border);
         }
 
-        .roadmap-status.progress {
-            color: #FAC775;
-            background: #FAC7751A;
-            border: 1px solid #FAC77540;
-        }
-
         .roadmap-text h3 {
             font-size: 14px;
             font-weight: 500;
@@ -613,7 +618,7 @@
 
         footer p, footer a {
             font-family: var(--mono);
-            font-size: 11.5px;
+            font-size: 12px;
             color: var(--text-muted);
         }
 
@@ -688,7 +693,7 @@
         <nav class="top-nav">
             <a href="#pipeline">Pipeline</a>
             <a href="#capabilities">Capabilities</a>
-            <a href="#case-study">Pilot</a>
+            <a href="#production">Production</a>
             <a href="#built">What's Built</a>
             <a href="/services/" class="services-link">Services →</a>
         </nav>
@@ -697,15 +702,16 @@
 
 <main>
     <div class="statusline">
-        <span class="dot"></span>IN-HOUSE PROJECT <span class="sep">/</span> CASE STUDY <span class="sep">/</span> BUILT BY THE SILO FORGE
+        <span class="dot"></span>IN-HOUSE PROJECT <span class="sep">/</span> CASE STUDY <span class="sep">/</span> BUILT
+        BY THE SILO FORGE
     </div>
 
     <h1>An in-house pipeline,<br><span class="dim">built end-to-end.</span></h1>
 
     <p class="subhead">
-        ScriptCast is an in-house project by The Silo Forge: a local-first pipeline that compiles declarative
-        YAML scripts into mastered audio and video files (FLAC, MP3, M4B, MP4), using a local Python inference
-        microservice and an automated FFmpeg DSP pipeline.
+        ScriptCast is an in-house project by The Silo Forge: a local-first desktop application and audio pipeline
+        that compiles declarative YAML scripts into mastered audio and video deliverables (FLAC, MP3, M4B, MP4),
+        backed by a local Python inference microservice and automated FFmpeg signal processing.
     </p>
 
     <div class="code-block">
@@ -722,13 +728,13 @@
             <span class="key">author</span>: <span class="str">Algernon Blackwood</span>
             <span class="key">anthology</span>: <span class="str">The Empty House and Other Ghost Stories</span>
             <span class="key">year</span>: <span class="str">"1906"</span>
-            <span class="key">description</span>: <span class="str">"Dramatization of Algernon Blackwood's 1906 short story."</span>
+            <span class="key">description</span>: <span class="str">"Full-cast audio drama adaptation of Algernon Blackwood's 1906 story."</span>
             <span class="key">coverImage</span>: <span class="str">cover.png</span>
-            <span class="key">genre</span>: <span class="str">Supernatural Horror</span>
+            <span class="key">genre</span>: <span class="str">Audio Drama</span>
 
             <span class="key">mastering</span>:
-            <span class="key">audioProfile</span>: <span class="str">EBU-R128</span>       <span class="cmt"># Target -23.0 LUFS, -1.0 dBTP, LRA 20.0</span>
-            <span class="key">videoProfile</span>: <span class="str">YouTube</span>        <span class="cmt"># 1080p 24fps (h264_nvenc / libx264), AAC 384k</span>
+            <span class="key">audioProfile</span>: <span class="str">EBU-R128</span> <span class="cmt"># Target -23.0 LUFS, -1.0 dBTP, LRA 20.0</span>
+            <span class="key">videoProfile</span>: <span class="str">YouTube</span> <span class="cmt"># 1080p 24fps (h264_nvenc / libx264), AAC 384k</span>
             <span class="key">limiterEnabled</span>: <span class="num">true</span>
             <span class="key">limiterAttackMs</span>: <span class="num">5</span>
             <span class="key">limiterReleaseMs</span>: <span class="num">50</span>
@@ -753,8 +759,7 @@
             - <span class="key">number</span>: <span class="num">1</span>
             <span class="key">fromLine</span>: <span class="num">1</span>
             <span class="key">toLine</span>: <span class="num">5</span>
-            <span class="key">file</span>: <span class="str">mus_1_overture_thesis_of_evil.flac</span>
-            <span class="key">duration</span>: <span class="num">108</span>
+            <span class="key">file</span>: <span class="str">mus_1_overture.flac</span>
             <span class="key">duckUnderDialogue</span>: <span class="num">true</span>
             <span class="key">duckAmountDb</span>: <span class="num">-6</span>
             <span class="key">offsetMs</span>: <span class="num">-12000</span>
@@ -769,23 +774,25 @@
             <span class="key">duckAmountDb</span>: <span class="num">-3</span>
             <span class="key">loopCrossfadeMs</span>: <span class="num">2000</span>
 
-            <span class="key">images</span>:
-            - <span class="key">file</span>: <span class="str">img-cover.jpg</span>
-            <span class="key">filters</span>:
-            - <span class="key">type</span>: <span class="str">noise</span>
-            <span class="key">strength</span>: <span class="num">40</span>
-            - <span class="key">type</span>: <span class="str">fadeIn</span>
-            <span class="key">durationMs</span>: <span class="num">2000</span></div>
+            <span class="key">video</span>:
+            <span class="key">coverFile</span>: <span class="str">cover.jpg</span>
+            <span class="key">fadeInStartSeconds</span>: <span class="num">2.0</span>
+            <span class="key">fadeInDurationSeconds</span>: <span class="num">2.0</span>
+            <span class="key">fadeOutDurationSeconds</span>: <span class="num">2.0</span>
+            <span class="key">stampFile</span>: <span class="str">stamp.png</span>
+            <span class="key">stampCorner</span>: <span class="str">BottomRight</span></div>
     </div>
     <p class="code-caption">
-        A single schema encapsulates character voice profiles, line acoustics, continuous looped beds, sound design cues, deterministic ducking policies, and target mastering profiles.
+        A single base schema defines character rosters, line acoustics, looped ambient beds, sound cues,
+        timeline-anchored ducking rules, static video layout, and target mastering profiles.
     </p>
 
     <section id="pipeline">
         <div class="section-label">Pipeline</div>
         <h2>From script to mastered files.</h2>
         <p class="section-intro">
-            Processing runs locally from start to finish. Audio files are validated, synthesized, aligned, normalized, and packaged without leaving the workstation.
+            Processing runs locally from start to finish. Audio stems are validated, synthesized, aligned, normalized,
+            and packaged without external cloud dependencies.
         </p>
 
         <div class="pipeline-steps">
@@ -793,35 +800,45 @@
                 <div class="pipeline-num">1</div>
                 <div class="pipeline-text">
                     <h3>Preflight Checks</h3>
-                    <p>Scans the physical project hierarchy, validates referenced audio stems across localized category directories, queries the inference service health endpoint, and verifies FFmpeg/FFprobe system binaries.</p>
+                    <p>Validates the YAML schema, checks the physical project layout and localized asset folders,
+                        verifies FFmpeg and FFprobe binaries, and ensures all referenced audio and cover files exist
+                        before committing GPU time.</p>
                 </div>
             </div>
             <div class="pipeline-step">
                 <div class="pipeline-num">2</div>
                 <div class="pipeline-text">
-                    <h3>Local Synthesis &amp; Queue</h3>
-                    <p>Dispatches text, reference audio, and generation parameters to the inference service over HTTP. Supports modular voice and audio engines (Breeze for voice synthesis and voice design, Stable Audio for cues) with individual item regeneration.</p>
+                    <h3>Local Inference Microservice &amp; Task Queue</h3>
+                    <p>Dispatches voice design, zero-shot voice cloning, and sound synthesis requests over typed HTTP to
+                        a local Python FastAPI service. Supports per-category engine routing, isolated worker
+                        subprocesses, atomic file writes, and explicit VRAM unloading.</p>
                 </div>
             </div>
             <div class="pipeline-step">
                 <div class="pipeline-num">3</div>
                 <div class="pipeline-text">
-                    <h3>Stem Normalization &amp; Cache</h3>
-                    <p>Calibrates individual audio files to category reference levels (Dialogue: -20.0 LUFS, Music: -32.0 LUFS, Ambience: -34.0 LUFS, SFX: -6.0 dBFS/dBTP). Measurements are stored in <code>lufs.yaml</code> to skip re-measuring unchanged files.</p>
+                    <h3>Stem Normalization &amp; Loudness Cache</h3>
+                    <p>Calibrates individual audio files to category reference levels (Dialogue, Voices &amp; Intro:
+                        -20.0 LUFS; Music: -32.0 LUFS; Ambience: -34.0 LUFS; SFX: -6.0 dBTP peak). Measurements persist
+                        in <code>lufs.yaml</code> to skip reprocessing unchanged files.</p>
                 </div>
             </div>
             <div class="pipeline-step">
                 <div class="pipeline-num">4</div>
                 <div class="pipeline-text">
-                    <h3>Sample-Accurate Timeline &amp; Frame-Evaluated Ducking</h3>
-                    <p>Calculates timeline coordinates from physical audio durations and punctuation-based prosody. Generates an FFmpeg volume expression (<code>volume=...:eval=frame</code>) anchored to dialogue boundaries with grouping gaps and edge crossfades to prevent pumping artifacts.</p>
+                    <h3>Timeline Assembly &amp; Frame-Evaluated Ducking</h3>
+                    <p>Computes exact timeline coordinates from measured clip durations and punctuation-based pauses.
+                        Builds FFmpeg volume expressions (<code>volume=...:eval=frame</code>) anchored to dialogue
+                        intervals with grouping gaps and hysteresis to prevent pumping artifacts.</p>
                 </div>
             </div>
             <div class="pipeline-step">
                 <div class="pipeline-num">5</div>
                 <div class="pipeline-text">
                     <h3>Two-Pass Mastering, Tagging &amp; Video Delivery</h3>
-                    <p>Applies two-pass loudness normalization (<code>loudnorm</code>) and peak limiting. Injects tags and chapter timecodes into FLAC, MP3 (320 kbps), and M4B (AAC 256 kbps) containers via ATL. Extracts promotional MP3 samplers and renders 1080p MP4 video using NVENC or software encoding with modular filter chains.</p>
+                    <p>Measures the pre-master to run linear two-pass loudness normalization (<code>loudnorm</code>) and
+                        peak limiting. Writes tags and chapter markers into FLAC, MP3 (320 kbps), and M4B (AAC 256 kbps)
+                        files via ATL, extracts promotional MP3 samplers, and compiles 1080p MP4 video.</p>
                 </div>
             </div>
         </div>
@@ -831,7 +848,8 @@
         <div class="section-label">Capabilities</div>
         <h2>Signal processing and mastering defined in script.</h2>
         <p class="section-intro">
-            Audio properties are declared directly in text or edited through dedicated application panels. The pipeline builds and executes FFmpeg filter chains automatically.
+            Audio parameters are declared in YAML or edited through dedicated desktop views. The application compiles
+            and executes the corresponding FFmpeg filter graphs automatically.
         </p>
 
         <div class="features">
@@ -843,8 +861,11 @@
                     </svg>
                 </div>
                 <div class="feature-text">
-                    <h3>Avalonia Desktop Studio &amp; SoundFlow In-Process Playback</h3>
-                    <p>Cross-platform desktop interface with virtualized asset lists, search and ungenerated filters, and in-process audio preview via SoundFlow (MiniAudio device backend), avoiding external process spawning and buffer underruns.</p>
+                    <h3>Avalonia Desktop Studio &amp; Contextual SoundFlow Playback</h3>
+                    <p>Cross-platform C# / Avalonia UI with virtualized asset lists, text search with inline
+                        highlighting, cue-category filters, and in-process audio preview via SoundFlow. Supports
+                        auditioning isolated lines directly inside the mixed master track or continuous playback from
+                        any line.</p>
                 </div>
             </div>
             <div class="feature-row">
@@ -855,8 +876,10 @@
                     </svg>
                 </div>
                 <div class="feature-text">
-                    <h3>Multi-Language Sidecar Architecture</h3>
-                    <p>Maintain localized productions in English, European Spanish, or Latin American Spanish. Structural cues and timeline boundaries remain centralized in the master script while transcripts and audio assets resolve via language sidecars (e.g. <code>script.es-es.yaml</code>).</p>
+                    <h3>Multi-Language Sidecar Structure</h3>
+                    <p>Produce episodes in English, European Spanish, or Latin American Spanish from a single base
+                        script. Structural timing, acoustic settings, and sound cues stay centralized while spoken
+                        intros, transcripts, and voice references resolve from language sidecar files.</p>
                 </div>
             </div>
             <div class="feature-row">
@@ -868,8 +891,10 @@
                     </svg>
                 </div>
                 <div class="feature-text">
-                    <h3>Asset Synthesis &amp; Queue</h3>
-                    <p>Synthesize entire productions or enqueue individual dialogue takes, character voice profiles, sound effects, and ambient beds into an asynchronous task queue with real-time execution tracking.</p>
+                    <h3>Background Generation Queue &amp; Selective Mix Testing</h3>
+                    <p>Dockable task queue for batch or single-item regeneration of character voices, spoken intros,
+                        dialogue takes, and audio cues without blocking UI editing. Individual dialogues and
+                        intersecting cues can be temporarily excluded from mastering to audit partial mixes.</p>
                 </div>
             </div>
             <div class="feature-row">
@@ -880,8 +905,10 @@
                     </svg>
                 </div>
                 <div class="feature-text">
-                    <h3>Production Profiles</h3>
-                    <p>Configurable mastering presets targeting industry standards: EBU-R128 (-23.0 LUFS, -1.0 dBTP), ATSC-A/85 (-24.0 LUFS, -2.0 dBTP), Podcast-AES (-16.0 LUFS, -1.0 dBTP), and Audible-ACX (-20.0 LUFS, -3.0 dBTP).</p>
+                    <h3>Broadcast &amp; Streaming Mastering Profiles</h3>
+                    <p>Built-in delivery presets targeting industry loudness and true-peak standards: EBU-R128 (-23.0
+                        LUFS, -1.0 dBTP), ATSC-A/85 (-24.0 LUFS, -2.0 dBTP), Audible-ACX (-20.0 LUFS, -3.0 dBTP), and
+                        Podcast-AES (-16.0 LUFS, -1.0 dBTP).</p>
                 </div>
             </div>
             <div class="feature-row">
@@ -894,7 +921,9 @@
                 </div>
                 <div class="feature-text">
                     <h3>Spatial &amp; Environmental Acoustic Filters</h3>
-                    <p>Calculates distance attenuation with air absorption modeling, occlusion filtering, dynamic timeline pan sweeps (from start to end coordinates), stereo widening, and parametric acoustic presets (Room, Hall, Cave, Telephone).</p>
+                    <p>Models distance attenuation with air absorption low-pass filtering, physical occlusion, dynamic
+                        pan sweeps from start to end coordinates, stereo width control, and parametric acoustic spaces
+                        (Room, Hall, Cave, Telephone).</p>
                 </div>
             </div>
             <div class="feature-row">
@@ -908,8 +937,10 @@
                     </svg>
                 </div>
                 <div class="feature-text">
-                    <h3>Equal-Power Loop Tiling</h3>
-                    <p>Continuous ambient beds and musical drones are pre-processed into seamless loop tiles using a constant-power quarter-sine (<code>qsin</code> acrossfade) window to maintain constant signal energy across boundaries.</p>
+                    <h3>Equal-Power Loop Tiling &amp; External Asset Import</h3>
+                    <p>External audio files imported into a project are automatically transcoded to FLAC and normalized
+                        to category levels. Continuous ambient beds are pre-processed into seamless loop tiles using
+                        constant-power quarter-sine (<code>qsin</code>) crossfades.</p>
                 </div>
             </div>
             <div class="feature-row">
@@ -922,47 +953,47 @@
                     </svg>
                 </div>
                 <div class="feature-text">
-                    <h3>Video Packaging &amp; Sampler Generation</h3>
-                    <p>Muxes mastered audio streams with visual cues into YouTube-compliant 1080p MP4 files using NVENC hardware encoding (fallback to libx264) with Ken Burns zoom-pan drift, grain, vignette, and opacity fades. Procedurally extracts and crossfades promotional audio samplers.</p>
+                    <h3>Static Video Compilation &amp; Promotional Samplers</h3>
+                    <p>Muxes mastered MP3 streams with static cover artwork, fade transitions, and an optional corner
+                        watermark stamp (configurable position, scale, margins, and opacity) into 1080p MP4 files using
+                        NVENC with automatic fallback to libx264. Extracts and crossfades 60–90s audio samplers from
+                        declared script segments.</p>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="case-study">
-        <div class="section-label">Pilot</div>
-        <h2>Pilot: The Empty House.</h2>
+    <section id="production">
+        <div class="section-label">Production Showcase</div>
+        <h2>In production: The Spectral Cabinet.</h2>
         <p class="section-intro">
-            Production run exercising batch orchestration and DSP on a complete screenplay.
+            ScriptCast powers <strong>The Spectral Cabinet</strong>, an audio-first imprint producing full-cast
+            dramatizations of classic supernatural short stories in the public domain.
         </p>
 
         <div class="case-study">
-            <div class="case-label">Integration Run</div>
-            <h3>The Empty House</h3>
-            <div class="meta">Algernon Blackwood · 1906 · Multi-Cast Drama · Mastering: EBU-R128 / YouTube MP4</div>
+            <div class="case-label">Published Catalog · Live</div>
+            <h3>The Empty House &amp; Ongoing Series</h3>
+            <div class="meta">Full-Cast Supernatural Audio Dramas · Mastering: EBU-R128 / 1080p MP4</div>
             <p>
-                Integration run across a 176-dialogue screenplay, 15 looped ambient beds, 21 music cues, and 20 SFX cues using acoustic environment presets (Room, Hall, Cave, Telephone).
+                Launched with <em>The Empty House</em> (Algernon Blackwood, 1906)—a 45-minute full-cast adaptation
+                spanning 176 dialogue lines, 15 looped ambient beds, 21 scored music cues, and 20 spatialized sound
+                effects—the pipeline runs in active production to build themed audio drama anthologies.
             </p>
             <p>
-                The pipeline exercises batched inference through the local microservice, ducking matrix generation, stem normalization, two-pass mastering, metadata tagging, and video encoding into distribution files.
+                Every published episode is compiled unattended from its YAML script: localized voice synthesis, stem
+                normalization, frame-accurate ducking, two-pass broadcast loudness mastering, chaptered container
+                tagging, and YouTube-ready video packaging.
             </p>
 
             <div class="specs-grid">
                 <div class="spec-item">
-                    <div class="spec-title">Dialogue Lines</div>
-                    <div class="spec-value">176 Lines (Multi-Cast)</div>
+                    <div class="spec-title">Pilot Scale</div>
+                    <div class="spec-value">176 Lines · ~45 Min Runtime</div>
                 </div>
                 <div class="spec-item">
-                    <div class="spec-title">Musical Cues</div>
-                    <div class="spec-value">21 Scored Cues</div>
-                </div>
-                <div class="spec-item">
-                    <div class="spec-title">Ambient Beds</div>
-                    <div class="spec-value">15 Looped Beds</div>
-                </div>
-                <div class="spec-item">
-                    <div class="spec-title">Sound Effects</div>
-                    <div class="spec-value">20 Foley Cues</div>
+                    <div class="spec-title">Sound Design</div>
+                    <div class="spec-value">21 Music · 15 Ambience · 20 SFX</div>
                 </div>
                 <div class="spec-item">
                     <div class="spec-title">Loudness Target</div>
@@ -973,6 +1004,11 @@
                     <div class="spec-value">FLAC, MP3, M4B, MP4 Video</div>
                 </div>
             </div>
+
+            <a href="https://www.youtube.com/@TheSpectralCabinet" target="_blank" rel="noopener noreferrer"
+               class="case-link">
+                Listen to published productions on @TheSpectralCabinet →
+            </a>
         </div>
     </section>
 
@@ -980,50 +1016,59 @@
         <div class="section-label">What's Built</div>
         <h2>Implementation notes.</h2>
         <p class="section-intro">
-            What has been built and what is being validated. This is a case study of a working system, not a product roadmap.
+            Summary of completed subsystems currently running in production.
         </p>
 
         <div class="roadmap-list">
             <div class="roadmap-item">
                 <span class="roadmap-status shipped">Built</span>
                 <div class="roadmap-text">
-                    <h3>Avalonia Desktop Studio &amp; YAML Parser</h3>
-                    <p>Cross-platform GUI with virtualized item lists, script lifecycle persistence, in-process SoundFlow MiniAudio playback, and multi-language editing dialogs.</p>
+                    <h3>Avalonia Desktop Studio &amp; YAML Document Manager</h3>
+                    <p>Cross-platform desktop workstation with virtualized lists, search and cue filtering, contextual
+                        SoundFlow playback, background generation queue, and multi-language sidecar editing.</p>
                 </div>
             </div>
             <div class="roadmap-item">
                 <span class="roadmap-status shipped">Built</span>
                 <div class="roadmap-text">
-                    <h3>Local Inference Client</h3>
-                    <p>HTTP request dispatch and execution tracking against a local Python inference microservice (Breeze, Stable Audio).</p>
+                    <h3>Multi-Engine Python Inference Microservice</h3>
+                    <p>Local FastAPI service supporting voice design, voice cloning, and sound cue generation with lazy
+                        model loading, explicit VRAM unloading, isolated worker subprocesses, and atomic disk
+                        writes.</p>
                 </div>
             </div>
             <div class="roadmap-item">
                 <span class="roadmap-status shipped">Built</span>
                 <div class="roadmap-text">
-                    <h3>DSP, Ducking &amp; Mastering</h3>
-                    <p>Timeline-anchored frame-evaluated ducking envelopes, continuous pan sweeps, equal-power loop tiling, and two-pass loudness mastering (EBU-R128, ATSC-A/85, Podcast-AES, Audible-ACX).</p>
+                    <h3>DSP, Ducking &amp; Two-Pass Mastering</h3>
+                    <p>Timeline-anchored frame-evaluated ducking envelopes, dynamic pan sweeps, equal-power loop tiling,
+                        and two-pass loudness mastering (EBU-R128, ATSC-A/85, Podcast-AES, Audible-ACX).</p>
                 </div>
             </div>
             <div class="roadmap-item">
                 <span class="roadmap-status shipped">Built</span>
                 <div class="roadmap-text">
-                    <h3>Packaging &amp; Video Rendering</h3>
-                    <p>Master FLAC export, ID3v2 MP3, chaptered M4B with embedded artwork via ATL, promotional sampler extraction, and NVENC/libx264 1080p MP4 video delivery.</p>
+                    <h3>Container Tagging &amp; Video Packaging</h3>
+                    <p>24-bit FLAC master export, ID3v2 MP3, chaptered M4B with embedded cover art via ATL, promotional
+                        sampler extraction, and NVENC/libx264 1080p MP4 rendering with optional watermark stamps.</p>
                 </div>
             </div>
             <div class="roadmap-item">
                 <span class="roadmap-status shipped">Built</span>
                 <div class="roadmap-text">
-                    <h3>Unit Tests</h3>
-                    <p>Unit test suite covering core domain contracts, FFmpeg filter generation, video packaging and inference client adapters, and ViewModels using MockFileSystem and NSubstitute.</p>
+                    <h3>Automated Test Suite</h3>
+                    <p>Unit tests covering YAML parsing and schema validation, timeline calculation, FFmpeg filter graph
+                        generation, audio/video packaging, inference client adapters, and UI ViewModels.</p>
                 </div>
             </div>
             <div class="roadmap-item">
-                <span class="roadmap-status progress">In progress</span>
+                <span class="roadmap-status shipped">Live</span>
                 <div class="roadmap-text">
-                    <h3>Pilot Production Execution ("The Empty House")</h3>
-                    <p>End-to-end batch synthesis and master file export of the complete 176-line screenplay.</p>
+                    <h3>Live Production Catalog (<a href="https://www.youtube.com/@TheSpectralCabinet" target="_blank"
+                                                    rel="noopener noreferrer" style="color: var(--accent);">@TheSpectralCabinet</a>)
+                    </h3>
+                    <p>End-to-end production runs published online, validating multi-voice synthesis, automated mixing,
+                        and multi-format delivery on complete literary adaptations.</p>
                 </div>
             </div>
         </div>
@@ -1045,6 +1090,8 @@
             <a href="/">the_silo_forge</a> / ScriptCast — <span id="year"></span>
         </p>
         <div class="footer-links">
+            <a href="https://www.youtube.com/@TheSpectralCabinet" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <span class="sep">·</span>
             <a href="https://www.linkedin.com/in/byronsdec" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <span class="sep">·</span>
             <a href="mailto:contact@thesiloforge.com">contact@thesiloforge.com</a>
