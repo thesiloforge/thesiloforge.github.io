@@ -15,7 +15,7 @@
     <meta property="og:description"
           content="An in-house local-first pipeline that compiles YAML scripts into mastered audio and video. Case study.">
     <meta property="og:url" content="https://thesiloforge.com/scriptcast/">
-    <meta property="og:image" content="https://thesiloforge.com/og-scriptcast.png">
+    <meta property="og:image" content="https://thesiloforge.com/og-scriptcast.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
     <meta property="og:image:alt" content="ScriptCast — Case Study">
@@ -181,13 +181,13 @@
             color: var(--text-primary);
         }
 
-        nav.top-nav a.services-link {
+        /*nav.top-nav a.services-link {
             color: var(--accent);
         }
 
         nav.top-nav a.services-link:hover {
             color: var(--text-primary);
-        }
+        }*/
 
         main {
             max-width: 780px;
@@ -691,11 +691,12 @@
             <span class="version-tag">Case Study</span>
         </a>
         <nav class="top-nav">
-            <a href="#pipeline">Pipeline</a>
-            <a href="#capabilities">Capabilities</a>
-            <a href="#production">Production</a>
-            <a href="#built">What's Built</a>
-            <a href="/services/" class="services-link">Services →</a>
+            <a href="/services/">Services</a>
+
+            <!-- ScriptCast ya no es clickable -->
+            <span style="color: var(--accent); cursor: default;">ScriptCast</span>
+
+            <a href="/spectral-cabinet/">The Spectral Cabinet</a>
         </nav>
     </div>
 </header>
